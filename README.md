@@ -1,16 +1,155 @@
-## Hi there 👋
+<h1 align="center">Mariano Clavero</h1>
 
-<!--
-**orom2603/orom2603** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Java Developer | Backend | Game Development
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  📍 Zaragoza, Spain
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,cs,unity,postgres" />
+</p>
+
+<p align="center">
+  <a href="#español">🇪🇸 Español</a> ·
+  <a href="#english">🇬🇧 English</a>
+</p>
+
+---
+
+## Español
+
+¡Hola! 👋 Soy Mariano, estudiante de segundo curso de
+Desarrollo de Aplicaciones Multiplataforma (DAM) en
+el CPIFP Los Enlaces de Zaragoza.
+
+Mi principal interés es el desarrollo de software,
+especialmente la programación en Java y el desarrollo backend.
+También cuento con formación especializada en videojuegos,
+animación 3D y realidad virtual.
+
+🌍 Experiencia internacional como programador de videojuegos
+en Helsinki, Finlandia.
+
+🎓 Técnico Superior en Animaciones 3D, Juegos y Entornos
+Interactivos.
+
+🎮 Máster de FP en Desarrollo de Videojuegos y Realidad Virtual.
+
+💼 Actualmente busco prácticas profesionales donde seguir
+aprendiendo y tener la oportunidad de crecer dentro del equipo.
+
+## English
+
+Hi! 👋 I'm Mariano, a second-year Multiplatform Application
+Development (DAM) student at CPIFP Los Enlaces in Zaragoza,
+Spain.
+
+I'm particularly interested in software development,
+Java programming and backend development. I also have
+a background in game development, 3D animation and
+virtual reality.
+
+🌍 International experience as a game programmer
+in Helsinki, Finland.
+
+🎓 Higher Technician in 3D Animation, Games and
+Interactive Environments.
+
+🎮 Advanced vocational specialisation in Video Game
+Development and Virtual Reality.
+
+💼 Currently looking for an internship where I can
+learn, contribute and grow professionally within a team.
+
+---
+
+## 🛠️ Tecnologías | Tech Stack
+
+### Lenguajes | Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,kotlin,cs,python,js,html,css" />
+</p>
+
+### Backend y bases de datos | Backend & Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,postgres" />
+</p>
+
+### Desarrollo de videojuegos | Game Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=unity,unreal,godot,blender" />
+</p>
+
+### Herramientas | Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,androidstudio,eclipse,idea,vscode,linux" />
+</p>
+
+---
+
+## 🚀 Proyectos destacados | Featured Projects
+
+### 🎬 CineLista
+
+**Java · Spring Boot · Thymeleaf · REST API · DataTables**
+
+🇪🇸 Aplicación web para gestionar listas de películas,
+consultar estrenos y visualizar estadísticas mediante
+informes interactivos.
+
+🇬🇧 Web application for managing movie lists, browsing
+upcoming releases and visualising statistics through
+interactive reports.
+
+### 🎮 AZOTH
+
+**Unity · C# · Game Development**
+
+🇪🇸 Videojuego desarrollado como proyecto final de ciclo.
+Fui el programador principal, responsable del desarrollo
+de las mecánicas y de la integración de los elementos
+artísticos.
+
+🇬🇧 Video game developed as a final graduation project.
+As lead programmer, I was responsible for implementing
+game mechanics and integrating visual assets.
+
+🏆 **Primer premio / First Prize**
+
+IX Concurso Autonómico Antonio J. Diestre
+
+[📰 Noticia del premio | Award article](https://www.lacomarca.net/fp-reivindica-alcaniz-solucion-falta-trabajadores-medio-rural/)
+
+### 📱 Android Applications
+
+**Kotlin · Android Studio · REST API**
+
+🇪🇸 Colección de aplicaciones móviles desarrolladas
+durante mi formación en DAM.
+
+🇬🇧 Collection of mobile applications developed
+during my DAM studies.
+
+---
+
+## 🌍 Idiomas | Languages
+
+| Idioma / Language | Nivel / Level |
+|---|---|
+| 🇪🇸 Español / Spanish | Nativo / Native |
+| 🇬🇧 Inglés / English | Alto / Advanced |
+
+---
+
+<p align="center">
+  <b>Gracias por visitar mi perfil</b>
+  <br>
+  Thanks for visiting my profile!
+</p>
