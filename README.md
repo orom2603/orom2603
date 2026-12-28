@@ -9,7 +9,12 @@ Java Developer | Backend | Game Development
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,kotlin,cs,unity,postgres" />
+  <img src="https://skillicons.dev/icons?i=java" title="Java" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=spring" title="Spring Framework / Spring Boot" alt="Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=kotlin" title="Kotlin" alt="Kotlin" />
+  <img src="https://skillicons.dev/icons?i=cs" title="C#" alt="C#" />
+  <img src="https://skillicons.dev/icons?i=unity" title="Unity Engine" alt="Unity" />
+  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" />
 </p>
 
 <p align="center">
@@ -71,25 +76,41 @@ learn, contribute and grow professionally within a team.
 ### Lenguajes | Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,kotlin,cs,python,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=java" title="Java" alt="Java" />
+  <img src="https://skillicons.dev/icons?i=kotlin" title="Kotlin" alt="Kotlin" />
+  <img src="https://skillicons.dev/icons?i=cs" title="C#" alt="C#" />
+  <img src="https://skillicons.dev/icons?i=python" title="Python" alt="Python" />
+  <img src="https://skillicons.dev/icons?i=js" title="JavaScript" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html" title="HTML5" alt="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" title="CSS3" alt="CSS3" />
 </p>
 
 ### Backend y bases de datos | Backend & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,postgres" />
+  <img src="https://skillicons.dev/icons?i=spring" title="Spring Framework / Spring Boot" alt="Spring Boot" />
+  <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" />
 </p>
 
 ### Desarrollo de videojuegos | Game Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=unity,unreal,godot,blender" />
+  <img src="https://skillicons.dev/icons?i=unity" title="Unity Engine" alt="Unity" />
+  <img src="https://skillicons.dev/icons?i=unreal" title="Unreal Engine" alt="Unreal Engine" />
+  <img src="https://skillicons.dev/icons?i=godot" title="Godot Engine" alt="Godot" />
+  <img src="https://skillicons.dev/icons?i=blender" title="Blender" alt="Blender" />
 </p>
 
 ### Herramientas | Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,androidstudio,eclipse,idea,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" />
+  <img src="https://skillicons.dev/icons?i=github" title="GitHub" alt="GitHub" />
+  <img src="https://skillicons.dev/icons?i=androidstudio" title="Android Studio" alt="Android Studio" />
+  <img src="https://skillicons.dev/icons?i=eclipse" title="Eclipse IDE" alt="Eclipse" />
+  <img src="https://skillicons.dev/icons?i=idea" title="IntelliJ IDEA" alt="IntelliJ IDEA" />
+  <img src="https://skillicons.dev/icons?i=vscode" title="Visual Studio Code" alt="VS Code" />
+  <img src="https://skillicons.dev/icons?i=linux" title="Linux" alt="Linux" />
 </p>
 
 ---
