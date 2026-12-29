@@ -26,7 +26,7 @@ Java Developer | Backend | Game Development
 
 ## Español
 
-¡Hola! 👋 Soy Mariano, estudiante de segundo curso de
+¡Hola! Soy Mariano, estudiante de segundo curso de
 Desarrollo de Aplicaciones Multiplataforma (DAM) en
 el CPIFP Los Enlaces de Zaragoza.
 
@@ -35,20 +35,20 @@ especialmente la programación en Java y el desarrollo backend.
 También cuento con formación especializada en videojuegos,
 animación 3D y realidad virtual.
 
-🌍 Experiencia internacional como programador de videojuegos
+Experiencia internacional como programador de videojuegos
 en Helsinki, Finlandia.
 
-🎓 Técnico Superior en Animaciones 3D, Juegos y Entornos
+Técnico Superior en Animaciones 3D, Juegos y Entornos
 Interactivos.
 
-🎮 Máster de FP en Desarrollo de Videojuegos y Realidad Virtual.
+Máster de FP en Desarrollo de Videojuegos y Realidad Virtual.
 
-💼 Actualmente busco prácticas profesionales donde seguir
+Actualmente busco prácticas profesionales donde seguir
 aprendiendo y tener la oportunidad de crecer dentro del equipo.
 
 ## English
 
-Hi! 👋 I'm Mariano, a second-year Multiplatform Application
+Hi! I'm Mariano, a second-year Multiplatform Application
 Development (DAM) student at CPIFP Los Enlaces in Zaragoza,
 Spain.
 
@@ -57,21 +57,21 @@ Java programming and backend development. I also have
 a background in game development, 3D animation and
 virtual reality.
 
-🌍 International experience as a game programmer
+International experience as a game programmer
 in Helsinki, Finland.
 
-🎓 Higher Technician in 3D Animation, Games and
+Higher Technician in 3D Animation, Games and
 Interactive Environments.
 
-🎮 Advanced vocational specialisation in Video Game
+Advanced vocational specialisation in Video Game
 Development and Virtual Reality.
 
-💼 Currently looking for an internship where I can
+Currently looking for an internship where I can
 learn, contribute and grow professionally within a team.
 
 ---
 
-## 🛠️ Tecnologías | Tech Stack
+## Tecnologías | Tech Stack
 
 ### Lenguajes | Languages
 
@@ -115,9 +115,9 @@ learn, contribute and grow professionally within a team.
 
 ---
 
-## 🚀 Proyectos destacados | Featured Projects
+## Proyectos destacados | Featured Projects
 
-### 🎬 [CineLista](https://github.com/orom2603/CineLista)
+### [CineLista](https://github.com/orom2603/CineLista)
 
 **Java · Spring Boot · Thymeleaf · React · REST API · DataTables**
 
@@ -133,9 +133,9 @@ reports with CSV export.
   <img src="https://raw.githubusercontent.com/orom2603/CineLista/main/docs/screenshots/mi-lista.png" width="700" alt="CineLista">
 </a>
 
-[📂 Ver proyecto | View project](https://github.com/orom2603/CineLista)
+[Ver proyecto | View project](https://github.com/orom2603/CineLista)
 
-### 🎮 AZOTH
+### AZOTH
 
 **Unity · C# · Game Development**
 
@@ -148,13 +148,13 @@ artísticos.
 As lead programmer, I was responsible for implementing
 game mechanics and integrating visual assets.
 
-🏆 **Primer premio / First Prize**
+**Primer premio / First Prize**
 
 IX Concurso Autonómico Antonio J. Diestre
 
 [📰 Noticia del premio | Award article](https://www.lacomarca.net/fp-reivindica-alcaniz-solucion-falta-trabajadores-medio-rural/)
 
-### 📱 Android Applications
+### Android Applications
 
 **Kotlin · Android Studio · REST API**
 
@@ -166,7 +166,7 @@ during my DAM studies.
 
 ---
 
-## 🌍 Idiomas | Languages
+## Idiomas | Languages
 
 | Idioma / Language | Nivel / Level |
 |---|---|
