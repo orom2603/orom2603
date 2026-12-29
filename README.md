@@ -117,17 +117,23 @@ learn, contribute and grow professionally within a team.
 
 ## 🚀 Proyectos destacados | Featured Projects
 
-### 🎬 CineLista
+### 🎬 [CineLista](https://github.com/orom2603/CineLista)
 
-**Java · Spring Boot · Thymeleaf · REST API · DataTables**
+**Java · Spring Boot · Thymeleaf · React · REST API · DataTables**
 
-🇪🇸 Aplicación web para gestionar listas de películas,
-consultar estrenos y visualizar estadísticas mediante
-informes interactivos.
+🇪🇸 Aplicación web para gestionar películas y series,
+consultar estrenos y generar informes interactivos
+con exportación a CSV.
 
-🇬🇧 Web application for managing movie lists, browsing
-upcoming releases and visualising statistics through
-interactive reports.
+🇬🇧 Web application for managing movies and TV shows,
+browsing upcoming releases and generating interactive
+reports with CSV export.
+
+<a href="https://github.com/orom2603/CineLista">
+  <img src="https://raw.githubusercontent.com/orom2603/CineLista/main/docs/screenshots/mi-lista.png" width="700" alt="CineLista">
+</a>
+
+[📂 Ver proyecto | View project](https://github.com/orom2603/CineLista)
 
 ### 🎮 AZOTH
 
